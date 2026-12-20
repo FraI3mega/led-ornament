@@ -16,6 +16,8 @@ Made for day 6 of the Advent YSWS.
 
 ## BOM
 
+Prices are without delivery, taxes, customs, etc.
+
 | Item | Qty | Link | Price
 | --------------- | --------------- | --------------- | ---- |
 | PCB | 1 | [https://jlcpcb.com/] | 2USD |
@@ -27,3 +29,5 @@ Made for day 6 of the Advent YSWS.
 | NE555P| 1 | [https://www.tme.eu/pl/details/ne555p/uklady-watchdog-i-reset/texas-instruments/] | 3.05 PLN |
 | CD4017 | 1 | [https://www.tme.eu/pl/details/cd4017be/liczniki-dzielniki/texas-instruments/] | 5.76 PLN |
 | T93YA503KT20 Potentiometer | 1 | [https://www.tme.eu/pl/details/t93ya50k/potencjometry-tht-wieloobrotowe-3-8-cala/vishay/t93ya503kt20/] | 7.2 PLN |
+
+TME total: 45 PLN (with taxes)
