@@ -7,7 +7,7 @@ Made for day 6 of the Advent YSWS.
 
 ## Schematic
 
-[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/FraI3mega/led-ornament/tree/main/pcb)
+[![View PCB on KiCanvas](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/FraI3mega/led-ornament/tree/main/PCB)
 ![](assets/schematic.png)
 
 ## PCB
